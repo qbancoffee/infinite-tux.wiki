@@ -1,0 +1,96 @@
+===Infinite Tux===
+
+'''Infinite Tux''' is a 2D platformer game inspired by Infinite Mario. The game is procedurally generated every time it is replayed so you always play a different game.
+
+All of the original Nintendo assets have been replaced with free and open assets.
+
+==Origin==
+
+
+
+The game was originally written and released by Markus Persson(Notch) of Mojang as Infinite Mario Bros using Nintendo assets.
+Notch released the source code as public domain with a note stating that someone should replace the assets with open assets.
+
+Below is an excerpt.
+
+''Readme for Infinite Mario Bros''
+''10:47 AM 12/25/2006''
+
+
+''I stopped working on this project for three reasons;''
+#''I had to focus on my main project. This was just a fun side project.''
+#''I didn't feel comfortable abusing copyrighted material for non-personal use, and neither should you.''
+#''The competition this was an entry for ended.''
+
+''I'm releasing the source code for this project since I've gotten quite a bit of email with really''
+''good suggestions on how to make this better, but I don't have the time to implement them myself.''
+
+''The code (/src/) is released as public domain, so you can do with it what you wish.''
+''The art (/res/) is still copyright nintendo, so it's almost certainly NOT ok to do anything at all with it. Ask nintendo.''
+
+''And, please, if you're going to make a bigger project out of this, please consider replacing the art with legal art.''
+
+
+
+Since this note, all of the Nintendo assets were replaced with  CC and GPL assets and and thus Infinite Tux was born.
+The game is completely open source now.
+
+==Credits==
+
+'''Original Source Code'''
+* Markus Persson(Notch) of Mojang
+
+'''Modified Source Code Infinite Tux is based on'''
+* cflewis
+
+
+'''Graphics'''
+* endscene.gif -> replaced with a dancing tux from '''[http://pngimg.com/download/27024 Dancing Tux]'''
+* mariosheet.png --> drawn by qbancoffee and is GPL
+* smallmariosheet.png --> drawn by qbancoffee and is GPL
+* firemariosheet.png --> drawn by qbancoffee and is GPL
+* enemysheet.png --> drawn by qbancoffee and is GPL
+* itemsheet.png --> drawn by qbancoffee and is GPL
+* mapsheet.png --> drawn by qbancoffee and is GPL
+* worldmap.png --> drawn by qbancoffee and is GPL
+* particlesheet.png --> drawn by qbancoffee and is GPL
+* bgsheet.png --> drawn by qbancoffee and is GPL
+* logo.gif --> mostly drawn by qbancoffee and is GPL
+* title.gif --> mostly drawn by qbancoffee and is GPL
+* font.gif --> drawn by qbancoffee and is GPL
+* gameovergost.gif --> drawn by qbancoffee and is GPL
+
+
+'''Music'''
+
+* smwovr1.mid     -> replaced with '''[https://opengameart.org/content/long-away-home-8bit Long Away Home.mid]'''
+* smb3undr.mid    -> replaced with '''[https://opengameart.org/sites/default/files/ChaseMidi.mid ChaseMidi.mid]'''
+* smb3map1.mid    -> replaced with '''[https://opengameart.org/sites/default/files/files_0.zip 2.mid]'''
+* smwfortress.mid -> replaced with '''[https://opengameart.org/sites/default/files/files_0.zip 1.mid]'''
+* smwtitle.mid    -> replaced with '''[https://github.com/fredrik-johansson/midi archvile.mid]'''
+
+
+'''Sound Effects'''
+
+* exit.wav        -> replaced with '''[https://opengameart.org/sites/default/files/_release.zip start.ogg]'''
+* death.wav       -> replaced with '''[https://opengameart.org/sites/default/files/KL%20Peach%20Game%20Over%20III.wav KL Peach Game Over III.wav]'''
+* 1-up.wav r      -> replaced with '''fire-flower.wav''' from supertux sound inventory.
+* powerup.wav     -> replaced with '''[https://opengameart.org/content/power-up-level-up-beansjam Power Up.wav]'''
+* powerdown.wav   -> replaced with '''[https://opengameart.org/content/power-up-level-up-beansjam Power Up.wav]'''
+* bump.wav        -> replaced with '''sfx_sounds_impact1.wav''' by Juhani Junkala : juhani.junkala@musician.org
+* stomp.wav       -> replaced with '''sfx_alarm_loop6.wav''' by Juhani Junkala : juhani.junkala@musician.org
+* kick.wav        -> replaced with '''sfx_movement_ladder1loop.wav''' by Juhani Junkala : juhani.junkala@musician.org
+* sprout.wav      -> replaced with '''sfx_sound_neutral7.wav''' by Juhani Junkala : juhani.junkala@musician.org
+* coin.wav        -> replaced with '''sfx_coin_double1.wav'''  by Juhani Junkala : juhani.junkala@musician.org
+* fireball.wav    -> replaced with '''shoot.wav''' from supertux sound inventory
+* jump.wav        -> replaced with '''jump.wav''' from supertux sound inventory
+* breakblock.wav  -> replaced with '''[https://opengameart.org/content/50-cc0-retro-synth-sfx synth_misc_08.ogg]'''
+* cannon.wav      -> replaced with '''explosion.wav''' from supertux sound inventory
+
+==References==
+<references/>
+
+==External links==
+*[https://github.com/qbancoffee/infinite-tux GitHub page]
+*[https://libregamewiki.org/Infinite_Tux LibreGameWiki Page]
+
